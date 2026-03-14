@@ -15,7 +15,9 @@
       "Bash(ls:*)",
       "Bash(awk:*)",
       "WebSearch",
-      "Bash(docker logs:*)"
+      "Bash(docker logs:*)",
+      "Bash(docker version:*)",
+      "Bash(chmod:*)"
     ],
     "deny": [],
     "ask": []
